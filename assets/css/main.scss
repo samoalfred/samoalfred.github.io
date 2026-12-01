@@ -152,6 +152,41 @@ a.site-title.active {
   font-size: 1.15em !important;
 }
 
+.pub-video {
+  margin-top: 0.4em;
+
+  summary {
+    display: inline-block;
+    cursor: pointer;
+    padding: 0.15em 0.7em;
+    border: 1px solid #c4c2bc;
+    border-radius: 4px;
+    color: #615d5d;
+    list-style: none;
+    &::-webkit-details-marker { display: none; }
+    &:hover { background: #f2f1ee; }
+  }
+
+  &[open] summary { background: #f2f1ee; }
+
+  .pub-video__frame {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    aspect-ratio: 16 / 9;
+    margin-top: 0.6em;
+
+    iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      border-radius: 4px;
+    }
+  }
+}
+
 .research-dot {
   display: inline-block;
   width: 0.7em;

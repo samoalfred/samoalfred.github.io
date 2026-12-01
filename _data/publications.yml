@@ -6,6 +6,7 @@
   year: 2026
   publisher: "Springer"
   doi: "10.1007/s00170-026-19591-4"
+  # video: "YOUTUBE_ID"   # optional: the ID from youtu.be/<ID> or youtube.com/watch?v=<ID>
 
 - id: alfred2026cpagent
   type: article
@@ -115,6 +116,7 @@
   month: "01"
   publisher: "Springer"
   doi: "10.1007/s40964-025-00965-1"
+  video: "b9nuB8-lvPE"
 
 - id: alfred2025high
   type: article

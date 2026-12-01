@@ -40,6 +40,15 @@ author_profile: true
             <span class="booktitle">In <em>{{ entry.booktitle }}</em>.</span>
           {% endif %}
 
+          {% if entry.video %}
+            <details class="pub-video" data-video-id="{{ entry.video | escape }}">
+              <summary>&#9654; Video summary</summary>
+              <div class="pub-video__frame">
+                <a href="https://www.youtube.com/watch?v={{ entry.video | escape }}" target="_blank" rel="noopener">Watch on YouTube</a>
+              </div>
+            </details>
+          {% endif %}
+
           {% comment %}
             The section below, which used to display the DOI link text separately,
             is now commented out. This means only the title will be the link to the DOI.
@@ -58,3 +67,20 @@ author_profile: true
     <p>No publications found in <code>_data/publications.yml</code>. Please check the file.</p>
   {% endif %}
 </ol>
+
+<script>
+  // Load each YouTube player only when its "Video summary" is opened.
+  document.querySelectorAll('details.pub-video').forEach(function (d) {
+    d.addEventListener('toggle', function () {
+      var frame = d.querySelector('.pub-video__frame');
+      if (!d.open || frame.querySelector('iframe')) return;
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(d.dataset.videoId) + '?rel=0&autoplay=1';
+      iframe.title = 'Video summary';
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      frame.innerHTML = '';
+      frame.appendChild(iframe);
+    });
+  });
+</script>
