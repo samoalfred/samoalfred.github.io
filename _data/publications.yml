@@ -1,3 +1,12 @@
+- id: alfred2026defecttype
+  type: article
+  title: "A cross-validated assessment of defect-type mixture models for probabilistic fatigue life prediction of laser powder bed fused Ti-6Al-4V"
+  authors: "Alfred, Samuel Onimpa"
+  journal: "The International Journal of Advanced Manufacturing Technology"
+  year: 2026
+  publisher: "Springer"
+  doi: "10.1007/s00170-026-19591-4"
+
 - id: alfred2026cpagent
   type: article
   title: "CP-Agent: A harness-engineered agent for crystal plasticity simulation workflows"
