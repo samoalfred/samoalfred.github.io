@@ -54,7 +54,7 @@ author_profile: true
 
 ## Service
 
-* **Reviewer** (2025–2026): Progress in Additive Manufacturing; Journal of Alloys and Compounds; Journal of the Brazilian Society of Mechanical Sciences and Engineering; The Aeronautical Journal
+* **Reviewer** (2025–2026): Progress in Additive Manufacturing; Journal of Alloys and Compounds; Journal of the Brazilian Society of Mechanical Sciences and Engineering; The Aeronautical Journal; Integrating Materials and Manufacturing Innovation
 * **Volunteer Judge**, Senior Design Capstone Projects, George Mason University (2024–2025)
 
 </div>
