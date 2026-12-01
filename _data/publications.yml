@@ -6,7 +6,7 @@
   year: 2026
   publisher: "Springer"
   doi: "10.1007/s00170-026-19591-4"
-  # video: "YOUTUBE_ID"   # optional: the ID from youtu.be/<ID> or youtube.com/watch?v=<ID>
+  video: "cSMuWcp4XCA"
 
 - id: alfred2026cpagent
   type: article
@@ -18,6 +18,7 @@
   year: 2026
   publisher: "Elsevier"
   doi: "10.1016/j.commatsci.2026.115234"
+  video: "JEFN-fUNoTU"
 
 - id: alfred2026nitinol
   type: article
@@ -105,6 +106,7 @@
   month: "04"
   publisher: "Elsevier"
   doi: "10.1016/j.msea.2025.148395"
+  video: "Mikx_KE4OfY"
 
 - id: alfred2025data
   type: article
