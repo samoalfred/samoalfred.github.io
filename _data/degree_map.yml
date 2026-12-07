@@ -1,0 +1,54 @@
+# Stops on the CV "academic journey" map, in chronological order.
+# label: where the map label sits next to the marker (right, left, above, below).
+# current: true marks the present position (drawn as an open ring, not a number).
+
+- short: "B.Eng."
+  field: "Mechanical Engineering"
+  school: "University of Benin"
+  place: "Benin City, Nigeria"
+  city: "Benin City"
+  lat: 6.40
+  lon: 5.62
+  color: "#D85A30"
+  label: left
+
+- short: "M.Sc."
+  field: "Mechanical Engineering"
+  school: "University of Portsmouth"
+  place: "Portsmouth, United Kingdom"
+  city: "Portsmouth"
+  lat: 50.80
+  lon: -1.09
+  color: "#7F77DD"
+  label: right
+
+- short: "MEng"
+  field: "Mechanical Engineering / Applied Mathematics"
+  school: "Rensselaer Polytechnic Institute"
+  place: "Troy, NY, USA"
+  city: "Troy, NY"
+  lat: 42.73
+  lon: -73.68
+  color: "#1D9E75"
+  label: right
+
+- short: "Ph.D."
+  field: "Mechanical Engineering"
+  school: "George Mason University"
+  place: "Fairfax, VA, USA"
+  city: "Fairfax, VA"
+  lat: 38.83
+  lon: -77.31
+  color: "#2F6DB5"
+  label: below
+
+- short: "Now"
+  field: "Postdoctoral Research Fellow"
+  school: "University of Michigan"
+  place: "Ann Arbor, MI, USA"
+  city: "Ann Arbor, MI"
+  lat: 42.28
+  lon: -83.74
+  color: "#888780"
+  label: above
+  current: true

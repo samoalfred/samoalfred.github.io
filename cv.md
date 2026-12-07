@@ -11,6 +11,8 @@ author_profile: true
 
 ### Degrees
 
+{% include degree-map.html %}
+
 * **Ph.D., Mechanical Engineering** George Mason University, Fairfax, VA, USA  
     *Advisor: Dr. Mehdi Amiri*<br> 
     *Dissertation: "Fatigue of Additively Manufactured Nickel-Based Superalloys Operating in Harsh Environments."*

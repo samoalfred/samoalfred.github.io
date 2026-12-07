@@ -187,6 +187,135 @@ a.site-title.active {
   }
 }
 
+/* Academic journey map (CV page) */
+.degree-map {
+  display: block;          // the theme makes <figure> a flex row
+  width: 100%;
+  margin: 0.5em 0 2em;
+
+  .degree-map__canvas {
+    display: none;
+    background: #faf9f6;
+    border: 1px solid #ebe9e4;
+    border-radius: 8px;
+    overflow: hidden;
+    svg { display: block; width: 100%; height: auto; }
+  }
+  &.is-ready .degree-map__canvas { display: block; }
+
+  .dm-dots { fill: #c3bfb5; }
+
+  .dm-arc__glow {
+    fill: none;
+    stroke-width: 8;
+    stroke-opacity: 0.13;
+    stroke-linecap: round;
+    transition: opacity 0.6s ease;
+  }
+  .dm-arc__line {
+    fill: none;
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.85s ease-in-out;
+  }
+
+  .dm-stop { cursor: default; transition: opacity 0.25s ease; }
+  .dm-pop {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.3, 1.6, 0.5, 1);
+  }
+  .dm-stop.is-hidden .dm-pop { opacity: 0; transform: scale(0.3); }
+
+  .dm-badge { stroke: #fff; stroke-width: 2; }
+  .dm-num { fill: #fff; font-weight: 700; font-family: inherit; }
+  .dm-ring { fill: #fff; stroke-width: 2.5; }
+  .dm-pulse {
+    fill: none;
+    stroke-width: 2;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: dm-pulse 2.2s ease-out infinite;
+  }
+
+  .dm-label {
+    font-family: inherit;
+    font-size: 12px;
+    fill: #3d3b37;
+    paint-order: stroke;
+    stroke: #faf9f6;
+    stroke-width: 4px;
+    stroke-linejoin: round;
+  }
+  .dm-label__deg { font-weight: 700; }
+  .dm-label__city { fill: #6b6862; font-size: 11px; }
+
+  &.is-focus .dm-arc:not(.is-on),
+  &.is-focus .dm-stop:not(.is-on) { opacity: 0.3; }
+
+  /* Numbered list under the map */
+  .degree-map__steps {
+    list-style: none;
+    margin: 0.9em 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(11em, 1fr));
+    gap: 0.6em;
+  }
+  .degree-map__step {
+    display: flex;
+    gap: 0.55em;
+    align-items: flex-start;
+    margin: 0;
+    padding: 0.55em 0.6em;
+    border-radius: 6px;
+    border-top: 3px solid var(--c);
+    background: #faf9f6;
+    font-size: 1em;
+    line-height: 1.35;
+    text-align: left;
+    outline: none;
+    transition: background 0.2s ease, opacity 0.2s ease;
+    &.is-on, &:focus-visible { background: #f1efea; }
+  }
+  &.is-focus .degree-map__step:not(.is-on) { opacity: 0.45; }
+
+  .degree-map__badge {
+    flex: none;
+    width: 1.7em;
+    height: 1.7em;
+    border-radius: 50%;
+    background: var(--c);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.85em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .is-current .degree-map__badge {
+    background: #fff;
+    border: 2.5px solid var(--c);
+    box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 9px var(--c);
+  }
+  .degree-map__text strong { color: #3d3b37; }
+  .degree-map__field,
+  .degree-map__school,
+  .degree-map__place { display: block; }
+  .degree-map__field { color: #3d3b37; }
+  .degree-map__school { color: #555; }
+  .degree-map__place { color: #888780; font-size: 0.92em; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .dm-pulse { animation: none; }
+  }
+}
+
+@keyframes dm-pulse {
+  0%   { transform: scale(0.8); opacity: 0.7; }
+  100% { transform: scale(2.1); opacity: 0; }
+}
+
 .research-dot {
   display: inline-block;
   width: 0.7em;
