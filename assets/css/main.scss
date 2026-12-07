@@ -259,7 +259,7 @@ a.site-title.active {
     margin: 0.9em 0 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr));
     gap: 0.45em;
   }
   @media (max-width: 600px) {

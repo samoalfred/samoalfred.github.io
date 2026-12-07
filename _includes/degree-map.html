@@ -1,6 +1,6 @@
 <figure class="degree-map" id="degree-map" data-stops='{{ site.data.degree_map | jsonify | escape }}'>
 <div class="degree-map__canvas" role="img" aria-label="Map of the academic journey: {% for d in site.data.degree_map %}{{ d.short }} in {{ d.place }}{% unless forloop.last %}, then {% endunless %}{% endfor %}."></div>
-<ol class="degree-map__steps">
+<ol class="degree-map__steps" style="--n: {{ site.data.degree_map | size }};">
 {% for d in site.data.degree_map %}<li class="degree-map__step{% if d.current %} is-current{% endif %}" data-i="{{ forloop.index0 }}" style="--c: {{ d.color }};" tabindex="0"><span class="degree-map__badge">{% unless d.current %}{{ forloop.index }}{% endunless %}</span><span class="degree-map__text"><strong>{{ d.short }}</strong><span class="degree-map__school">{{ d.school }}</span><span class="degree-map__place">{{ d.city }}</span></span></li>
 {% endfor %}</ol>
 <ul class="degree-map__theses">

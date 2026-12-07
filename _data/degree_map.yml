@@ -54,14 +54,3 @@
   work: "Dissertation"
   title: "Fatigue of Additively Manufactured Nickel-Based Superalloys Operating in Harsh Environments"
   advisor: "Dr. Mehdi Amiri"
-
-- short: "Now"
-  field: "Postdoctoral Research Fellow"
-  school: "University of Michigan"
-  place: "Ann Arbor, MI, USA"
-  city: "Ann Arbor, MI"
-  lat: 42.28
-  lon: -83.74
-  color: "#888780"
-  label: above
-  current: true
