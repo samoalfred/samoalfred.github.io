@@ -1,6 +1,7 @@
 # Stops on the CV "academic journey" map, in chronological order.
 # label: where the map label sits next to the marker (right, left, above, below).
 # current: true marks the present position (drawn as an open ring, not a number).
+# work / title / advisor: shown in the compact list under the map (newest first).
 
 - short: "B.Eng."
   field: "Mechanical Engineering"
@@ -11,6 +12,9 @@
   lon: 5.62
   color: "#D85A30"
   label: left
+  work: "Project"
+  title: "Reliability Assessment of the Central Generating Power Plant of the University of Benin"
+  advisor: "Dr. Godfrey Ariavie"
 
 - short: "M.Sc."
   field: "Mechanical Engineering"
@@ -21,6 +25,9 @@
   lon: -1.09
   color: "#7F77DD"
   label: right
+  work: "Thesis"
+  title: "CFD Design for a Recirculating Swimming Pool"
+  advisor: "Dr. James Buick"
 
 - short: "MEng"
   field: "Mechanical Engineering / Applied Mathematics"
@@ -31,6 +38,9 @@
   lon: -73.68
   color: "#1D9E75"
   label: right
+  work: "Project"
+  title: "Virtual Intelligent Preceptor: A Deep Learning-Based Learner Model Development"
+  advisor: "Dr. Suvranu De"
 
 - short: "Ph.D."
   field: "Mechanical Engineering"
@@ -41,6 +51,9 @@
   lon: -77.31
   color: "#2F6DB5"
   label: below
+  work: "Dissertation"
+  title: "Fatigue of Additively Manufactured Nickel-Based Superalloys Operating in Harsh Environments"
+  advisor: "Dr. Mehdi Amiri"
 
 - short: "Now"
   field: "Postdoctoral Research Fellow"

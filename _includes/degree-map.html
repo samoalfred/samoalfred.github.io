@@ -3,5 +3,8 @@
 <ol class="degree-map__steps">
 {% for d in site.data.degree_map %}<li class="degree-map__step{% if d.current %} is-current{% endif %}" data-i="{{ forloop.index0 }}" style="--c: {{ d.color }};" tabindex="0"><span class="degree-map__badge">{% unless d.current %}{{ forloop.index }}{% endunless %}</span><span class="degree-map__text"><strong>{{ d.short }}</strong> <span class="degree-map__field">{{ d.field }}</span><span class="degree-map__school">{{ d.school }}</span><span class="degree-map__place">{{ d.place }}</span></span></li>
 {% endfor %}</ol>
+<ul class="degree-map__theses">
+{% for d in site.data.degree_map reversed %}{% if d.title %}<li style="--c: {{ d.color }};"><strong>{{ d.short }}</strong> {{ d.work }}: <em>&ldquo;{{ d.title }}&rdquo;</em> <span class="degree-map__advisor">&middot; Advisor: {{ d.advisor }}</span></li>
+{% endif %}{% endfor %}</ul>
 </figure>
 <script src="{{ '/assets/js/degree-map.js' | relative_url }}" defer></script>

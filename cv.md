@@ -13,22 +13,6 @@ author_profile: true
 
 {% include degree-map.html %}
 
-* **Ph.D., Mechanical Engineering** George Mason University, Fairfax, VA, USA  
-    *Advisor: Dr. Mehdi Amiri*<br> 
-    *Dissertation: "Fatigue of Additively Manufactured Nickel-Based Superalloys Operating in Harsh Environments."*
-
-* **MEng, Mechanical Engineering / Applied Mathematics** Rensselaer Polytechnic Institute, Troy, NY, USA  
-    *Advisor: Dr. Suvranu De*<br>
-    *Project: "Virtual Intelligent Preceptor: A Deep Learning-Based Learner Model Development"*
-
-* **M.Sc., Mechanical Engineering** University of Portsmouth, Portsmouth, United Kingdom  
-    *Advisor: Dr. James Buick*<br> 
-    *Thesis: "CFD Design for a Recirculating Swimming Pool"*
-
-* **B.Eng., Mechanical Engineering** University of Benin, Benin City, Nigeria  
-    *Advisor: Dr. Godfrey Ariavie*<br>
-    *Project: "Reliability Assessment of the Central Generating Power Plant of the University of Benin"*
-
 ## Skills
 
 ### Testing Expertise/Capabilities

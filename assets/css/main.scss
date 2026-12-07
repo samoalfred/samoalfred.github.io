@@ -306,6 +306,23 @@ a.site-title.active {
   .degree-map__school { color: #555; }
   .degree-map__place { color: #888780; font-size: 0.92em; }
 
+  /* Compact theses / advisors list, newest first */
+  .degree-map__theses {
+    list-style: none;
+    margin: 0.9em 0 0;
+    padding: 0;
+    text-align: left;
+    li {
+      margin: 0 0 0.35em;
+      padding-left: 0.6em;
+      border-left: 3px solid var(--c);
+      font-size: 1em;
+      line-height: 1.45;
+    }
+    strong { color: var(--c); margin-right: 0.15em; }
+  }
+  .degree-map__advisor { color: #6b6862; white-space: nowrap; }
+
   @media (prefers-reduced-motion: reduce) {
     .dm-pulse { animation: none; }
   }
